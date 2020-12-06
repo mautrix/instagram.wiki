@@ -4,4 +4,4 @@ Welcome to the mautrix-instagram wiki!
 Matrix room: [#instagram:maunium.net](https://matrix.to/#/#instagram:maunium.net)
 
 ## Table of contents
-The bridge doesn't exist yet, so there's no content in this wiki.
+There's no content in this wiki yet. The bridge setup works the same way as most of my other bridges.
